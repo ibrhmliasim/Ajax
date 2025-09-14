@@ -1,0 +1,24 @@
+
+main{
+    table{
+        max-width: auto;
+    };
+
+    tbody > tr{
+        cursor: pointer;
+    }
+
+    .input-group{
+        max-width: 30vh;
+    }
+
+    label{
+        margin-top: 7px;
+    }
+
+    #search-address{
+        min-width: 30vh;
+        text-align: center;
+    }
+
+}
